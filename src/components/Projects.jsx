@@ -10,7 +10,7 @@ export const Projects = () => {
       image: '/fitme.jpg',
       tech: ['React.js', 'TailwindCSS', 'Flask', 'MongoDB', 'OpenCV', 'TensorFlow'],
       github: 'https://github.com/Fardeenkhan17/FitMe-AI-TrialRoom',
-      demo: 'https://fitme.fardeen.dev'
+      demo: 'https://fit-me-1wqp.vercel.app/'
     },
     {
       title: 'PetHub — Veterinary System',
